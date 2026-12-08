@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나의 여정 사용자 매뉴얼 (v0.8)</title>
+<style>
+:root{--bg:#f8f5ef;--fg:#222;--sub:#666;--card:#fff;--line:#dde6e0;--acc:#2F7A5B;--mint:#E4F0E9}
+@media (prefers-color-scheme: dark){:root{--bg:#141816;--fg:#e8e8e8;--sub:#a0a8a3;--card:#1d2320;--line:#34403a;--acc:#6cc39c;--mint:#22312a}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.75}
+header{background:#2F7A5B;color:#fff;padding:22px 16px}
+header h1{margin:0;font-size:1.6em} header p{margin:4px 0 0;opacity:.85}
+main{max-width:860px;margin:0 auto;padding:8px 16px 60px}
+h2{margin-top:1.8em;border-bottom:3px solid var(--acc);padding-bottom:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:12px 0}
+.tip{border-left:5px solid var(--acc)}
+nav{background:var(--mint);border-radius:12px;padding:10px 14px;margin-top:14px}
+nav a{display:inline-block;margin:3px 10px 3px 0;color:var(--acc)}
+table{border-collapse:collapse;width:100%} th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top} th{background:var(--mint)}
+.wrap{overflow-x:auto} li{margin:3px 0}
+</style>
+</head>
+<body>
+<header><h1>👣 나의 여정 — 사용자 매뉴얼</h1><p>v0.8 기준 · 2026-12-08 · 걸은 길과 그때의 순간을 함께 남기는 앱</p></header>
+<main>
+<nav><a href="#s1">1. 시작하기</a><a href="#s2">2. 기록 남기기</a><a href="#s3">3. 촬영 화면</a><a href="#s4">4. 목록·크게 보기</a><a href="#s5">5. 따라 걷기·거꾸로 걷기</a><a href="#s6">6. 공유·가져오기</a><a href="#s7">7. 백업·복구</a><a href="#s8">8. 설정</a><a href="updates.html">업데이트 내역</a></nav>
+
+<h2 id="s1">1. 시작하기 — 여정 시작·끝·취소</h2>
+<div class="card"><ul>
+<li>첫 화면 <b>여정 시작</b> → 걷는 길이 저절로 기록됩니다. 화면을 꺼도 계속 기록됩니다(알림 줄에 «기록 중» 표시).</li>
+<li>가운데 큰 판: 기록 중이면 흐른 시간·출발 시각·거리·평균 속도·기록 수, 아니면 오늘 남긴 기록 수와 마지막 여정.</li>
+<li><b>여정 끝</b> → 지도 위 마무리 그림이 만들어지고 제목·코멘트를 적습니다. 제목 칸을 누르면 기본 제목이 통째로 골라져 바로 새로 쓸 수 있습니다.</li>
+<li><b>여정 취소</b> → 이번 여정을 시작하지 않은 것으로 합니다. 그 사이 남긴 사진·메모·녹음은 지우지 않고 «여정 밖 기록»으로 옮깁니다.</li>
+<li>기록 간격(설정 → 기본 설정)만큼 움직일 때마다 한 점이 남습니다. 기본 20m.</li>
+</ul></div>
+
+<h2 id="s2">2. 기록 남기기 — 사진·동영상·메모·녹음</h2>
+<div class="card"><ul>
+<li>맨 아래 📷 사진 · ✏️ 메모 · 🎙 녹음 = 언제든 바로 기록. 여정 중이면 그 여정에, 아니면 «여정 밖 기록»에 들어갑니다.</li>
+<li>기록마다 일시·위치·주소가 저절로 붙고, 가까운 곳에서 전에 쓴 장소명을 먼저 채워 줍니다.</li>
+<li>녹음: 잠시 멈춤·계속·저장·버리기. 📝 수정에서 «AI 요약 요청»으로 요약을 받아 메모로 바꿀 수 있습니다.</li>
+</ul></div>
+
+<h2 id="s3">3. 촬영 화면</h2>
+<div class="card wrap"><table>
+<tr><th>단추</th><th>하는 일</th></tr>
+<tr><td>사진 / 동영상</td><td>사진은 4:3, 동영상은 16:9 — 미리보기와 찍히는 범위가 같습니다.</td></tr>
+<tr><td>⚡ 켬 · 🚫 끔 · 🅰 자동</td><td>플래시(누를 때마다 바뀜). 동영상은 🔦 조명 켬 / 🌑 조명 끔.</td></tr>
+<tr><td>☀− · 밝기 · ☀+</td><td>밝기 보정. 역광이면 +, 불빛이 번지면 −. 가운데를 누르면 0으로.</td></tr>
+<tr><td>🌙 야간 · ✨ HDR</td><td>폰이 지원할 때만 보입니다. 야간은 찍는 동안 1~3초 폰을 멈추세요.</td></tr>
+<tr><td>💡 전광판</td><td>CCTV 안내판·전광판처럼 LED 글씨가 안 찍힐 때. LED 는 아주 빠르게 깜빡여 짧은 셔터에는 꺼진 순간만 찍힙니다. 셔터를 1/50초로 길게, 감도를 낮게 찍어 글씨를 살립니다. 폰이 수동 노출을 지원할 때만 보입니다.</td></tr>
+<tr><td>🏷 일시·주소</td><td>사진에 일시·주소 도장을 찍을지(기본 켬). 이번만 끌 수 있습니다.</td></tr>
+<tr><td>화면 누르기</td><td>그 자리에 초점·밝기를 맞춥니다(역광일 때 얼굴을 누르세요).</td></tr>
+<tr><td>📱</td><td>폰 기본 카메라로 찍어 가져오기.</td></tr>
+</table></div>
+
+<h2 id="s4">4. 목록·크게 보기</h2>
+<div class="card"><ul>
+<li><b>📒 기록 목록</b>: 날짜·키워드·종류(사진·동영상·메모·소리)로 거르고, 누르면 크게 넘겨 봅니다(좌우로 밀기 · 두 손가락 확대).</li>
+<li>기록 크게 보기 위 칸: <b>여정 이름 · 기록 제목 · 일시 · 여정 시작 뒤 흐른 시간 · 그때까지 거리 · 그때까지 평균 속도</b>.</li>
+<li><b>🗺 여정 목록</b>: 여정마다 마무리 그림 · 일시 · 제목 · <b>기록 개수</b> · 거리·시간. 열 이름을 누르면 정렬.</li>
+<li>여정 크게 보기 아래: 🗑 삭제 · 📝 수정 · 📒 그 여정의 기록 · 📍 지도 · 👣 따라 걷기 · 📤 공유.</li>
+</ul></div>
+
+<h2 id="s5">5. 따라 걷기 · 거꾸로 걷기</h2>
+<div class="card tip"><ul>
+<li>여정 크게 보기 → 👣 → <b>처음부터</b>(그때와 같은 방향) 또는 <b>거꾸로</b>(도착지 → 출발지, 왔던 길로 되돌아가기).</li>
+<li>지도: 파랑 = 원래 길 · 초록 = 지금 내 길 · <b>보라 점 = «그때의 나»</b>(그때 같은 시간이 흘렀을 때 있던 자리).</li>
+<li>위 칸에 «그때보다 2분 빠름 · 150m 앞»처럼 <b>템포</b>가 나옵니다. 길뿐 아니라 걷는 속도까지 따라 할 수 있습니다. 길에서 150m 넘게 벗어나면 템포 비교를 잠시 멈춥니다.</li>
+<li>그때 사진·메모를 남긴 자리 60m 안에 오면 그때의 사진·메모·머문 시간이 뜹니다. «지금 다시 찍기»로 같은 자리를 다시 찍을 수 있습니다.</li>
+<li>시각 정보가 없는 GPX 경로는 길만 따라 걷고 템포 비교는 하지 않습니다.</li>
+</ul></div>
+
+<h2 id="s6">6. 공유·가져오기</h2>
+<div class="card"><ul>
+<li>📤 공유: 📄 여정 브리핑(PDF 한 장 — 지도·요약·사진 6장) · 여정 파일(경로만 / 사진·메모·머문 시간까지).</li>
+<li>여정 파일은 출발·도착 주변 300m 를 가릴 수 있습니다(집 위치 보호).</li>
+<li>받은 여정 파일이나 다른 앱의 GPX 파일: «나의 여정»으로 열거나 ⋮ → 여정 가져오기. GPX 점마다 시각이 있으면 거리·시간·평균 속도를 계산해 보여 줍니다.</li>
+</ul></div>
+
+<h2 id="s7">7. 백업·복구</h2>
+<div class="card"><ul>
+<li><b>전체 백업</b>: ⋮ → 설정 → 데이터 → 전체 백업. 모든 여정(경로·사진·동영상·녹음·지도 그림)과 여정 밖 기록을 zip 한 개로 저장합니다. 저장할 곳(내 파일·구글 드라이브 등)을 고릅니다.</li>
+<li><b>여정 하나만</b>: 여정 크게 보기 → 📤 공유 → 💾 이 여정 백업.</li>
+<li><b>백업에서 복구</b>: 파일을 고르면 든 여정 목록이 나오고, 원하는 것만 골라 복구합니다. 이 폰에 이미 있는 여정은 «건너뛰기» 또는 «사본으로 넣기». 어느 쪽이든 이 폰 기록은 덮어쓰지 않습니다.</li>
+<li>폰을 바꿀 때: 옛 폰에서 전체 백업 → 구글 드라이브 → 새 폰에서 백업에서 복구.</li>
+</ul></div>
+
+<h2 id="s8">8. 설정</h2>
+<div class="card wrap"><table>
+<tr><th>그룹</th><th>항목</th></tr>
+<tr><td>⚙ 기본 설정</td><td>기록 간격(5~200m) · 화면 보호(손대지 않으면 화면을 검게 — 다시 켜기 = 화면 두 번 톡, 기록·녹음은 계속)</td></tr>
+<tr><td>💾 데이터</td><td>전체 백업 · 백업에서 복구</td></tr>
+<tr><td>💬 피드백</td><td>피드백 버튼(불편한 순간 누르면 화면이 찍히고 글을 적음) · 보내기 · 고치기</td></tr>
+<tr><td>🛠 고급 설정</td><td>(앞으로 더할 자리)</td></tr>
+</table></div>
+<p class="sub" style="color:var(--sub)">앱 안 «📖 사용 매뉴얼»은 이 문서의 간단판입니다. 개발자: 보공</p>
+</main>
+</body>
+</html>
